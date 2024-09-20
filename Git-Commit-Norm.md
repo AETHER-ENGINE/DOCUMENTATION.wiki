@@ -1,0 +1,6 @@
+- [ADD][SCOPE]: Detail of the added feature
+- [UP][SCOPE]: Details of the update function
+- [DELETE][SCOPE]: Details of the deleted feature
+- [FIX][SCOPE]: Details of the fixed feature
+- [MERGE][SCOPE]: Detail the merge
+- [CHORE][SCOPE]: Detail the chore changes
